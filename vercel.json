@@ -1,0 +1,6 @@
+{
+  "installCommand": "pnpm install",
+  "buildCommand": "pnpm --filter @workspace/medical-referral-site run build",
+  "outputDirectory": "artifacts/medical-referral-site/dist/public",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
