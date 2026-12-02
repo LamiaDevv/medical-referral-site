@@ -11,7 +11,7 @@
 [![pnpm](https://img.shields.io/badge/pnpm-workspace-F69220?style=for-the-badge&logo=pnpm&logoColor=white)](https://pnpm.io)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](#-license)
 
-**🔗 Live site:** `https://medical-referral-site.vercel.app`
+**🔗 Live site:** `https://medical-referral-site-xi.vercel.app/`
 **💻 Source:** `https://github.com/LamiaDevv/medical-referral-site`
 
 [English](#-overview) · [العربية](README.ar.md)
